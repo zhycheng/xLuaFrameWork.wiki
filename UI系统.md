@@ -1,0 +1,4 @@
+UI系统实现了弹出UI，关闭UI，监听UI事件(主要就是UI打开和关闭的事件)
+UI实现了Update，LateUpdate，FixedUpdate函数，对应在具体页面的OnUpdate，OnLateUpdate，OnFixedUpdate函数，通过在C#层调用Lua来实现
+每个UI的OnCreate和OnDestroy()分别是在创建的时候和销毁的时候调用
+在BagPage中实现了垂直循环ScrollRect，并支持删除里面的某一项
