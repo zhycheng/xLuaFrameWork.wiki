@@ -1,0 +1,4 @@
+欢迎查看 xLuaFrameWork wiki!
+本项目着手于构建一个基于lua的开发框架，把常用功能集合进去，方便今后开发
+UIManager 管理游戏中的UI
+EventManager 管理游戏中的事件
